@@ -1,0 +1,24 @@
+# VS Code
+.vscode/
+*.code-workspace
+
+# C++ build outputs
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+
+# Build directories
+/build/
+/bin/
+/dist/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
